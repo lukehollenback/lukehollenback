@@ -15,7 +15,7 @@ I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-m
 
 **[Vocablo](https://getvocablo.com)** teaches real, conversational Mexican Spanish through widgets on your iPhone, iPad, and Mac, so you pick up words just by glancing at your screen. It also has practice games and conversations with an on-device model, with no account needed.
 
-<a href="https://getvocablo.com"><img src="https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="640"></a>
+<p align="center"><a href="https://getvocablo.com"><img src="https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="640"></a></p>
 
 [Download on the App Store](https://apps.apple.com/app/vocablo-learn-mexican-spanish/id6790215871)
 <!-- featured:end -->
@@ -30,8 +30,6 @@ I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-m
 
 <!-- repo-index:start -->
 ## 📦 Repositories
-
-🟢 marks repositories with commits in the last 90 days.
 
 ### 🔌 MCP Servers & Agent Services
 
@@ -108,6 +106,7 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 - 🟢 **[lukehollenback.github.io](https://github.com/lukehollenback/lukehollenback.github.io)**: The source for [lukehollenback.me](https://lukehollenback.me), built with Astro.
 - **[everymindai.com](https://github.com/lukehollenback/everymindai.com)**: A one-page, terminal-style manifesto for AI that belongs to everyone.
 
+<sub>🟢 Marks repositories with commits in the last 90 days.</sub><br>
 <sub>🔒 Skipped <!-- private-count:start -->14<!-- private-count:end --> private repositories.</sub>
 
 <!-- Left out on purpose: lukehollenback (this profile), ai-agent-icons (images only), defold-noise (no code yet), obsidian-whisper (unmodified fork). -->
@@ -115,4 +114,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-14 @ 23:35<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-14 @ 23:42<!-- updated:end --> Mountain Time.</sub></p>
