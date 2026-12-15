@@ -1,6 +1,4 @@
-Hello! My name is **Luke Hollenback** :wave:.
-
-You can see some of what I have worked on and am interested in below, or you can check out my [portfolio](https://lukehollenback.me). If you would like to support my continued community contributions, consider [:coffee: buying me a coffee](https://ko-fi.com/lukehollenback).
+Hello! My name is **Luke Hollenback** 👋. You can see some of what I have worked on below, or you can check out my [portfolio](https://lukehollenback.me).
 
 <!-- lately:start -->
 ## 🛠️ Lately
@@ -16,8 +14,6 @@ I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-m
 **[Vocablo](https://getvocablo.com)** teaches real, conversational Mexican Spanish through widgets on your iPhone, iPad, and Mac, so you pick up words just by glancing at your screen. It also has practice games and conversations with an on-device model, with no account needed.
 
 <p align="center"><a href="https://getvocablo.com"><img src="https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="640"></a></p>
-
-[Download on the App Store](https://apps.apple.com/app/vocablo-learn-mexican-spanish/id6790215871)
 <!-- featured:end -->
 
 <!-- writing:start -->
