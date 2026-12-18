@@ -3,9 +3,9 @@ Hello! My name is **Luke Hollenback** 👋. You can see some of what I have work
 <!-- lately:start -->
 ## 🛠️ Lately
 
-_The week ending December 14, 2026._
+_The week ending December 18, 2026._
 
-I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp), which gives Claude access to iCloud Calendar, Mail, and Contacts from a container you host yourself. I also rebuilt [obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp) around the same OAuth sign-in gate. The services in both run as a non-root user, and an automated test has to pass before a new version is published.
+I started [satchel](https://github.com/lukehollenback/satchel), a self-hosted library for game asset packs. It can already import `.zip`, `.7z`, and `.rar` archives from a folder into a SQLite catalog from the command line, and a web UI and MCP endpoint are planned next. Earlier in the week I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp), which gives Claude access to iCloud Calendar, Mail, and Contacts from a container you host yourself, and rebuilt [obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp) around the same OAuth sign-in gate.
 <!-- lately:end -->
 
 <!-- featured:start -->
@@ -49,6 +49,7 @@ _Templates, standards, and tooling for building software with AI in the loop._
 _Software for people to use, along with the sites that support it._
 
 - 🟢 **[vocablo-website](https://github.com/lukehollenback/vocablo-website)**: The site for [Vocablo](https://getvocablo.com), which teaches Mexican Spanish through iPhone, iPad, and Mac widgets. Get it on the [App Store](https://apps.apple.com/app/vocablo-learn-mexican-spanish/id6790215871).
+- 🟢 **[satchel](https://github.com/lukehollenback/satchel)**: A self-hosted game asset library, in early development. It imports archives into a catalog from the command line today, with a web UI and MCP access for agents still to come.
 - **[wallpaper-generator](https://github.com/lukehollenback/wallpaper-generator)**: Makes desktop and mobile wallpapers from color-theory palettes and layered patterns. [Try it in your browser](https://lukehollenback.github.io/wallpaper-generator/).
 
 ### 🎮 Games
@@ -110,4 +111,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-14 @ 23:52<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-18 @ 15:34<!-- updated:end --> Mountain Time.</sub></p>
