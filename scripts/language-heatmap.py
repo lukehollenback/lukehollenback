@@ -41,14 +41,13 @@ DOT = {
     'Shell': '#89e051', 'C': '#555555', 'GML': '#71b417', 'Astro': '#ff5a03', 'Lua': '#000080',
     'C#': '#178600', 'SQL': '#e38c00', 'Rust': '#dea584', 'Java': '#b07219', 'Kotlin': '#A97BFF',
     'Ruby': '#701516', 'PHP': '#4F5D95', 'Vue': '#41b883', 'Svelte': '#ff3e00', 'Dart': '#00B4AB',
-    'GDShader': '#478CBF', 'Markdown': '#083fa1', 'Config': '#db61a2', 'Other': '#8b949e',
+    'GDShader': '#478CBF', 'Markdown': '#083fa1', 'Config': '#db61a2',
 }
+NEUTRAL = '#8b949e'   # For a language with no color above, and for the legend.
 SKIP = re.compile(r'(^|/)(node_modules|dist|build|vendor|\.godot|\.import|addons|Pods|DerivedData|coverage)/'
                   r'|\.min\.(js|css)$'
                   r'|(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|Package\.resolved|go\.sum|poetry\.lock|uv\.lock)$')
 AUTHOR = re.compile(r'^(Luke Hollenback|Claude|claude\[bot\])$')
-MIN_TOTAL = 10   # Languages with fewer commits than this are grouped as Other.
-MAX_ROWS = 14
 
 THEMES = {
     'light': {'text': '#59636e', 'strong': '#1f2328', 'empty': '#eff2f5'},
@@ -86,16 +85,8 @@ def collect(root):
 
 
 def rows_from(counts):
-    ranked = sorted(counts, key=lambda k: -sum(counts[k].values()))
-    keep = [k for k in ranked if sum(counts[k].values()) >= MIN_TOTAL][:MAX_ROWS]
-    rows = [(k, counts[k]) for k in keep]
-    other = collections.Counter()
-    for k in ranked:
-        if k not in keep:
-            other.update(counts[k])
-    if other:
-        rows.append(('Other', other))
-    return rows
+    """Every language gets a row, most commits first."""
+    return sorted(counts.items(), key=lambda kv: -sum(kv[1].values()))
 
 
 def rgb(hex_color):
@@ -112,13 +103,16 @@ def luminance(hex_color):
     return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
 
 
-def shade(lang, lv, theme):
-    """The color of a square: the language's own color, fainter at lower activity."""
-    t = THEMES[theme]
-    color = DOT.get(lang, DOT['Other'])
+def visible(color, theme):
+    """Lighten very dark language colors on the dark theme, where they would vanish."""
     if theme == 'dark' and luminance(color) < 0.12:
-        color = mix(color, '#ffffff', 0.35)   # Very dark language colors would vanish on a dark page.
-    return mix(t['empty'], color, STRENGTH[lv])
+        return mix(color, '#ffffff', 0.35)
+    return color
+
+
+def shade(color, lv, theme):
+    """The color of a square: the language's own color, fainter at lower activity."""
+    return mix(THEMES[theme]['empty'], visible(color, theme), STRENGTH[lv])
 
 
 def level(n, top):
@@ -159,14 +153,14 @@ def render(rows, theme, today):
 
     for r, (lang, c) in enumerate(rows):
         y = top_pad + r * step
-        out.append(f'<circle cx="{left - 84}" cy="{y + cell / 2}" r="4.5" fill="{DOT.get(lang, DOT["Other"])}"/>')
+        out.append(f'<circle cx="{left - 84}" cy="{y + cell / 2}" r="4.5" fill="{visible(DOT.get(lang, NEUTRAL), theme)}"/>')
         out.append(f'<text class="name" x="{left - 74}" y="{y + 10}">{lang}</text>')
         for i, quarter in enumerate(quarters):
             x = left + i * step
             lv = level(c.get(quarter, 0), top)
             delay = i * 0.025 + r * 0.01
             out.append(f'<rect class="c" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" '
-                       f'fill="{shade(lang, lv, theme)}" style="animation-delay:{delay:.3f}s;'
+                       f'fill="{shade(DOT.get(lang, NEUTRAL), lv, theme)}" style="animation-delay:{delay:.3f}s;'
                        f'transform-origin:{x + cell / 2}px {y + cell / 2}px"/>')
         out.append(f'<text x="{left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
 
@@ -176,7 +170,7 @@ def render(rows, theme, today):
     out.append(f'<text x="{lx - 30}" y="{base}">Less</text>')
     for i in range(5):
         out.append(f'<rect x="{lx + i * step}" y="{base - 10}" width="{cell}" height="{cell}" rx="2.5" '
-                   f'fill="{shade("Other", i, theme)}"/>')
+                   f'fill="{shade(NEUTRAL, i, theme)}"/>')
     out.append(f'<text x="{lx + 5 * step + 4}" y="{base}">More</text>')
     out.append('</svg>')
     return '\n'.join(out) + '\n'
