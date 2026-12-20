@@ -4,7 +4,9 @@ Usage: python3 scripts/language-heatmap.py <clones-dir> <out-dir>
 
 <clones-dir> holds one clone per repository (bare, blob-less clones are enough, since only
 file names are read). For each quarter and language, the script counts the commits by Luke
-or his agents that touched at least one file in that language, then writes
+or his agents that touched at least one file in that language. The last ten years get a
+column per quarter, everything older shares one wide column, and the totals on the right
+cover all of history. It writes
 languages-light.svg and languages-dark.svg into <out-dir>. Only totals are written: no
 repository, file, or commit is named in the output.
 """
@@ -55,6 +57,7 @@ THEMES = {
 }
 # How far each activity level moves a square from the empty color toward the language's color.
 STRENGTH = [0, 0.3, 0.55, 0.8, 1.0]
+WINDOW = 40   # Quarters shown one by one: the last ten years. Older ones share a single wide column.
 
 
 def language_of(path):
@@ -123,22 +126,29 @@ def level(n, top):
 
 def render(rows, theme, today):
     t = THEMES[theme]
+    now = (today.year, (today.month - 1) // 3)
+    # The last WINDOW quarters, oldest first, ending with the current one.
+    quarters = [divmod(now[0] * 4 + now[1] - i, 4) for i in range(WINDOW - 1, -1, -1)]
+    earlier = {lang: sum(n for q, n in c.items() if q < quarters[0]) for lang, c in rows}
+    has_earlier = any(earlier.values())
+    top = max(n for _, c in rows for q, n in c.items() if q >= quarters[0])
+    # The wide column shows an average quarter of the older years, so it shades like the others.
     first = min(q for _, c in rows for q in c)
-    start_year = first[0]
-    quarters = [(y, q) for y in range(start_year, today.year + 1) for q in range(4)
-                if (y, q) <= (today.year, (today.month - 1) // 3)]
-    top = max(n for _, c in rows for n in c.values())
+    older_quarters = max(1, (quarters[0][0] - first[0]) * 4 + quarters[0][1] - first[1])
     cell, gap = 12, 3
     step = cell + gap
     left, top_pad, right = 96, 26, 52
-    width = left + len(quarters) * step - gap + right
+    wide = 2 * cell + gap                         # The column for everything before the window.
+    grid_left = left + (wide + gap + 3 if has_earlier else 0)
+    width = grid_left + len(quarters) * step - gap + right
     grid_h = len(rows) * step - gap
     height = top_pad + grid_h + 30
     font = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
            f'viewBox="0 0 {width} {height}" class="hm-{theme}" role="img" '
-           f'aria-label="Heatmap of commits per language per quarter since {start_year}">',
+           f'aria-label="Heatmap of commits per language per quarter since {quarters[0][0]}'
+           f'{", with earlier years combined in the first column" if has_earlier else ""}">',
            '<style>',
            f'.hm-{theme} text{{font-family:{font};font-size:11px;fill:{t["text"]}}}',
            f'.hm-{theme} .name{{fill:{t["strong"]}}}',
@@ -147,22 +157,27 @@ def render(rows, theme, today):
            '@media (prefers-reduced-motion:reduce){.c{animation:none;opacity:1}}',
            '</style>']
 
+    def square(x, y, w, fill, delay):
+        return (f'<rect class="c" x="{x}" y="{y}" width="{w}" height="{cell}" rx="2.5" fill="{fill}" '
+                f'style="animation-delay:{delay:.3f}s;transform-origin:{x + w / 2}px {y + cell / 2}px"/>')
+
+    if has_earlier:
+        out.append(f'<text x="{left + wide / 2}" y="{top_pad - 9}" text-anchor="middle">…</text>')
     for i, (y, q) in enumerate(quarters):
         if q == 0:
-            out.append(f'<text x="{left + i * step}" y="{top_pad - 9}">{y}</text>')
+            out.append(f'<text x="{grid_left + i * step}" y="{top_pad - 9}">{y}</text>')
 
     for r, (lang, c) in enumerate(rows):
         y = top_pad + r * step
-        out.append(f'<circle cx="{left - 84}" cy="{y + cell / 2}" r="4.5" fill="{visible(DOT.get(lang, NEUTRAL), theme)}"/>')
+        color = DOT.get(lang, NEUTRAL)
+        out.append(f'<circle cx="{left - 84}" cy="{y + cell / 2}" r="4.5" fill="{visible(color, theme)}"/>')
         out.append(f'<text class="name" x="{left - 74}" y="{y + 10}">{lang}</text>')
+        if has_earlier:
+            out.append(square(left, y, wide, shade(color, level(earlier[lang] / older_quarters, top), theme), r * 0.01))
         for i, quarter in enumerate(quarters):
-            x = left + i * step
-            lv = level(c.get(quarter, 0), top)
-            delay = i * 0.025 + r * 0.01
-            out.append(f'<rect class="c" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" '
-                       f'fill="{shade(DOT.get(lang, NEUTRAL), lv, theme)}" style="animation-delay:{delay:.3f}s;'
-                       f'transform-origin:{x + cell / 2}px {y + cell / 2}px"/>')
-        out.append(f'<text x="{left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
+            fill = shade(color, level(c.get(quarter, 0), top), theme)
+            out.append(square(grid_left + i * step, y, cell, fill, (i + 2) * 0.025 + r * 0.01))
+        out.append(f'<text x="{grid_left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
 
     base = top_pad + grid_h + 22
     out.append(f'<text x="{left}" y="{base}">Popular languages in my repos by commit.</text>')
