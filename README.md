@@ -110,9 +110,9 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 <!-- languages:start -->
 ## 🔥 Language Heatmap
 
-<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Heatmap of my commits per programming language, per quarter, since 2016."></picture></p>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Heatmap of my commits per language, including Markdown and config files, per quarter, since 2016."></picture></p>
 <!-- languages:end -->
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:44<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:49<!-- updated:end --> Mountain Time.</sub></p>

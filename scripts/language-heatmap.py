@@ -24,7 +24,16 @@ EXT = {
     '.html': 'HTML', '.css': 'CSS', '.scss': 'CSS', '.sql': 'SQL', '.rs': 'Rust',
     '.java': 'Java', '.kt': 'Kotlin', '.cs': 'C#', '.rb': 'Ruby', '.php': 'PHP',
     '.vue': 'Vue', '.svelte': 'Svelte', '.dart': 'Dart', '.gdshader': 'GDShader',
+    # Prose counts too: specs, READMEs, prompts, and skills are how agents get programmed.
+    '.md': 'Markdown', '.mdx': 'Markdown', '.rst': 'Markdown', '.adoc': 'Markdown',
+    '.json': 'Config', '.jsonc': 'Config', '.yaml': 'Config', '.yml': 'Config', '.toml': 'Config',
+    '.ini': 'Config', '.cfg': 'Config', '.conf': 'Config', '.xml': 'Config', '.plist': 'Config',
+    '.properties': 'Config',
 }
+# Files known by their whole name rather than their extension.
+NAMES = {'dockerfile': 'Config', 'makefile': 'Config', '.gitignore': 'Config', '.dockerignore': 'Config',
+         '.editorconfig': 'Config', '.gitattributes': 'Config',
+         '.env': 'Config', '.env.example': 'Config'}
 # Colors from GitHub Linguist, so each language looks the way it does elsewhere on GitHub.
 DOT = {
     'TypeScript': '#3178c6', 'HTML': '#e34c26', 'CSS': '#663399', 'Swift': '#F05138',
@@ -32,13 +41,14 @@ DOT = {
     'Shell': '#89e051', 'C': '#555555', 'GML': '#71b417', 'Astro': '#ff5a03', 'Lua': '#000080',
     'C#': '#178600', 'SQL': '#e38c00', 'Rust': '#dea584', 'Java': '#b07219', 'Kotlin': '#A97BFF',
     'Ruby': '#701516', 'PHP': '#4F5D95', 'Vue': '#41b883', 'Svelte': '#ff3e00', 'Dart': '#00B4AB',
-    'GDShader': '#478CBF', 'Other': '#8b949e',
+    'GDShader': '#478CBF', 'Markdown': '#083fa1', 'Config': '#db61a2', 'Other': '#8b949e',
 }
 SKIP = re.compile(r'(^|/)(node_modules|dist|build|vendor|\.godot|\.import|addons|Pods|DerivedData|coverage)/'
-                  r'|\.min\.(js|css)$')
+                  r'|\.min\.(js|css)$'
+                  r'|(^|/)(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|bun\.lockb?|Package\.resolved|go\.sum|poetry\.lock|uv\.lock)$')
 AUTHOR = re.compile(r'^(Luke Hollenback|Claude|claude\[bot\])$')
 MIN_TOTAL = 10   # Languages with fewer commits than this are grouped as Other.
-MAX_ROWS = 12
+MAX_ROWS = 14
 
 THEMES = {
     'light': {'text': '#59636e', 'strong': '#1f2328', 'empty': '#eff2f5'},
@@ -46,6 +56,11 @@ THEMES = {
 }
 # How far each activity level moves a square from the empty color toward the language's color.
 STRENGTH = [0, 0.3, 0.55, 0.8, 1.0]
+
+
+def language_of(path):
+    name = os.path.basename(path).lower()
+    return NAMES.get(name) or EXT.get(os.path.splitext(name)[1])
 
 
 def collect(root):
@@ -65,8 +80,7 @@ def collect(root):
             seen.add(sha)
             year, mon = month.split('-')
             quarter = (int(year), (int(mon) - 1) // 3)
-            for lang in {EXT[os.path.splitext(f)[1].lower()] for f in files
-                         if f and not SKIP.search(f) and os.path.splitext(f)[1].lower() in EXT}:
+            for lang in {language_of(f) for f in files if f and not SKIP.search(f)} - {None}:
                 counts[lang][quarter] += 1
     return counts, len(repos)
 
