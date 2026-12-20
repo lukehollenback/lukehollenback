@@ -107,6 +107,15 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 <!-- Left out on purpose: lukehollenback (this profile). -->
 <!-- repo-index:end -->
 
+<!-- languages:start -->
+## 🔥 Language Heatmap
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
+  <img src="assets/languages-light.svg" alt="Heatmap of my commits per programming language, per quarter, since 2016.">
+</picture>
+<!-- languages:end -->
+
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:26<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:39<!-- updated:end --> Mountain Time.</sub></p>
