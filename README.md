@@ -49,13 +49,13 @@ _Software for people to use, along with the sites that support it._
 
 - 🟢 **[vocablo-website](https://github.com/lukehollenback/vocablo-website)**: The site for [Vocablo](https://getvocablo.com), which teaches Mexican Spanish through iPhone, iPad, and Mac widgets. Get it on the [App Store](https://apps.apple.com/app/vocablo-learn-mexican-spanish/id6790215871).
 - 🟢 **[satchel](https://github.com/lukehollenback/satchel)**: A self-hosted game asset library, in early development. People can browse packs, licenses, and project policies in its web UI today, and MCP access for agents comes next.
-- **[wallpaper-generator](https://github.com/lukehollenback/wallpaper-generator)**: Makes desktop and mobile wallpapers from color-theory palettes and layered patterns. [Try it in your browser](https://lukehollenback.github.io/wallpaper-generator/).
+- **[wallpaper-generator](https://github.com/lukehollenback/wallpaper-generator)**: Makes desktop and mobile wallpapers from color-theory palettes and layered patterns. [Try it in your browser](https://lukehollenback.me/wallpaper-generator/).
 
 ### 🎮 Games
 
 _Playable games, finished or not, along with their servers._
 
-- **[cryptic](https://github.com/lukehollenback/cryptic)**: A short, eerie Halloween mystery made in Godot. [Play it on itch.io](https://lukehollenback.itch.io/cryptic).
+- 🗄️ **[cryptic](https://github.com/lukehollenback/cryptic)**: A short, eerie Halloween mystery made in Godot. [Play it on itch.io](https://lukehollenback.itch.io/cryptic).
 - 🗄️ **[simons-song](https://github.com/lukehollenback/simons-song)**: A simple memory game for iOS, made in Godot.
 
 #### Arcane
@@ -109,4 +109,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-19 @ 15:19<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:26<!-- updated:end --> Mountain Time.</sub></p>
