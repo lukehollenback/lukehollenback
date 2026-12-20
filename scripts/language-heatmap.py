@@ -90,7 +90,7 @@ def level(n, top):
     return max(1, min(4, math.ceil(4 * math.log1p(n) / math.log1p(top))))
 
 
-def render(rows, repo_count, theme, today):
+def render(rows, theme, today):
     t = THEMES[theme]
     first = min(q for _, c in rows for q in c)
     start_year = first[0]
@@ -102,7 +102,7 @@ def render(rows, repo_count, theme, today):
     left, top_pad, right = 96, 26, 52
     width = left + len(quarters) * step - gap + right
     grid_h = len(rows) * step - gap
-    height = top_pad + grid_h + 44
+    height = top_pad + grid_h + 30
     font = "-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif"
 
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" '
@@ -134,13 +134,12 @@ def render(rows, repo_count, theme, today):
         out.append(f'<text x="{left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
 
     base = top_pad + grid_h + 22
-    out.append(f'<text x="{left}" y="{base}">Commits per quarter across all {repo_count} of my repositories, '
-               f'public, private, and archived. Updated {today:%B} {today.day}, {today.year}.</text>')
+    out.append(f'<text x="{left}" y="{base}">Popular languages in my repos.</text>')
     lx = width - right - 5 * step - 30
-    out.append(f'<text x="{lx - 30}" y="{base + 14}">Less</text>')
+    out.append(f'<text x="{lx - 30}" y="{base}">Less</text>')
     for i, color in enumerate(t['levels']):
-        out.append(f'<rect x="{lx + i * step}" y="{base + 4}" width="{cell}" height="{cell}" rx="2.5" fill="{color}"/>')
-    out.append(f'<text x="{lx + 5 * step + 4}" y="{base + 14}">More</text>')
+        out.append(f'<rect x="{lx + i * step}" y="{base - 10}" width="{cell}" height="{cell}" rx="2.5" fill="{color}"/>')
+    out.append(f'<text x="{lx + 5 * step + 4}" y="{base}">More</text>')
     out.append('</svg>')
     return '\n'.join(out) + '\n'
 
@@ -155,7 +154,7 @@ def main():
     os.makedirs(out_dir, exist_ok=True)
     for theme in THEMES:
         with open(os.path.join(out_dir, f'languages-{theme}.svg'), 'w') as f:
-            f.write(render(rows, repo_count, theme, today))
+            f.write(render(rows, theme, today))
     print(f'{repo_count} repositories, {len(rows)} rows: ' + ', '.join(f'{k} {sum(c.values())}' for k, c in rows))
 
 

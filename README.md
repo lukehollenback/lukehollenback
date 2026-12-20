@@ -110,10 +110,7 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 <!-- languages:start -->
 ## 🔥 Language Heatmap
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg">
-  <img src="assets/languages-light.svg" alt="Heatmap of my commits per programming language, per quarter, since 2016.">
-</picture>
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/languages-dark.svg"><img src="assets/languages-light.svg" alt="Heatmap of my commits per programming language, per quarter, since 2016."></picture></p>
 <!-- languages:end -->
 
 ---

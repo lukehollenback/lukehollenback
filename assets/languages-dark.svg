@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="805" height="262" viewBox="0 0 805 262" class="hm-dark" role="img" aria-label="Heatmap of commits per language per quarter since 2016">
+<svg xmlns="http://www.w3.org/2000/svg" width="805" height="248" viewBox="0 0 805 248" class="hm-dark" role="img" aria-label="Heatmap of commits per language per quarter since 2016">
 <style>
 .hm-dark text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans',Helvetica,Arial,sans-serif;font-size:11px;fill:#9198a1}
 .hm-dark .name{fill:#f0f6fc}
@@ -628,12 +628,12 @@
 <rect class="c" x="726" y="206" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.170s;transform-origin:732.0px 212.0px"/>
 <rect class="c" x="741" y="206" width="12" height="12" rx="2.5" fill="#033a16" style="animation-delay:1.195s;transform-origin:747.0px 212.0px"/>
 <text x="762" y="216">6</text>
-<text x="96" y="240">Commits per quarter across all 32 of my repositories, public, private, and archived. Updated December 20, 2026.</text>
-<text x="618" y="254">Less</text>
-<rect x="648" y="244" width="12" height="12" rx="2.5" fill="#151b23"/>
-<rect x="663" y="244" width="12" height="12" rx="2.5" fill="#033a16"/>
-<rect x="678" y="244" width="12" height="12" rx="2.5" fill="#196c2e"/>
-<rect x="693" y="244" width="12" height="12" rx="2.5" fill="#2ea043"/>
-<rect x="708" y="244" width="12" height="12" rx="2.5" fill="#56d364"/>
-<text x="727" y="254">More</text>
+<text x="96" y="240">Popular languages in my repos.</text>
+<text x="618" y="240">Less</text>
+<rect x="648" y="230" width="12" height="12" rx="2.5" fill="#151b23"/>
+<rect x="663" y="230" width="12" height="12" rx="2.5" fill="#033a16"/>
+<rect x="678" y="230" width="12" height="12" rx="2.5" fill="#196c2e"/>
+<rect x="693" y="230" width="12" height="12" rx="2.5" fill="#2ea043"/>
+<rect x="708" y="230" width="12" height="12" rx="2.5" fill="#56d364"/>
+<text x="727" y="240">More</text>
 </svg>
