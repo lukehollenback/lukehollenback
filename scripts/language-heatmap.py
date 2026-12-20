@@ -171,7 +171,7 @@ def render(rows, theme, today):
         out.append(f'<text x="{left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
 
     base = top_pad + grid_h + 22
-    out.append(f'<text x="{left}" y="{base}">Popular languages in my repos.</text>')
+    out.append(f'<text x="{left}" y="{base}">Popular languages in my repos by commit.</text>')
     lx = width - right - 5 * step - 30
     out.append(f'<text x="{lx - 30}" y="{base}">Less</text>')
     for i in range(5):

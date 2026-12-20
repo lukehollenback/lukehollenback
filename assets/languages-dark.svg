@@ -722,7 +722,7 @@
 <rect class="c" x="726" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.190s;transform-origin:732.0px 242.0px"/>
 <rect class="c" x="741" y="236" width="12" height="12" rx="2.5" fill="#383f48" style="animation-delay:1.215s;transform-origin:747.0px 242.0px"/>
 <text x="762" y="246">6</text>
-<text x="96" y="270">Popular languages in my repos.</text>
+<text x="96" y="270">Popular languages in my repos by commit.</text>
 <text x="618" y="270">Less</text>
 <rect x="648" y="260" width="12" height="12" rx="2.5" fill="#151b23"/>
 <rect x="663" y="260" width="12" height="12" rx="2.5" fill="#383f48"/>
