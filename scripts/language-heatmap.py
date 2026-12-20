@@ -41,11 +41,11 @@ MIN_TOTAL = 10   # Languages with fewer commits than this are grouped as Other.
 MAX_ROWS = 12
 
 THEMES = {
-    'light': {'bg': 'none', 'text': '#59636e', 'strong': '#1f2328',
-              'levels': ['#eff2f5', '#aceebb', '#4ac26b', '#2da44e', '#116329']},
-    'dark': {'bg': 'none', 'text': '#9198a1', 'strong': '#f0f6fc',
-             'levels': ['#151b23', '#033a16', '#196c2e', '#2ea043', '#56d364']},
+    'light': {'text': '#59636e', 'strong': '#1f2328', 'empty': '#eff2f5'},
+    'dark': {'text': '#9198a1', 'strong': '#f0f6fc', 'empty': '#151b23'},
 }
+# How far each activity level moves a square from the empty color toward the language's color.
+STRENGTH = [0, 0.3, 0.55, 0.8, 1.0]
 
 
 def collect(root):
@@ -82,6 +82,29 @@ def rows_from(counts):
     if other:
         rows.append(('Other', other))
     return rows
+
+
+def rgb(hex_color):
+    h = hex_color.lstrip('#')
+    return [int(h[i:i + 2], 16) for i in (0, 2, 4)]
+
+
+def mix(a, b, f):
+    return '#' + ''.join(f'{round(x + (y - x) * f):02x}' for x, y in zip(rgb(a), rgb(b)))
+
+
+def luminance(hex_color):
+    lin = [(v / 255) / 12.92 if v / 255 <= 0.04045 else ((v / 255 + 0.055) / 1.055) ** 2.4 for v in rgb(hex_color)]
+    return 0.2126 * lin[0] + 0.7152 * lin[1] + 0.0722 * lin[2]
+
+
+def shade(lang, lv, theme):
+    """The color of a square: the language's own color, fainter at lower activity."""
+    t = THEMES[theme]
+    color = DOT.get(lang, DOT['Other'])
+    if theme == 'dark' and luminance(color) < 0.12:
+        color = mix(color, '#ffffff', 0.35)   # Very dark language colors would vanish on a dark page.
+    return mix(t['empty'], color, STRENGTH[lv])
 
 
 def level(n, top):
@@ -129,7 +152,7 @@ def render(rows, theme, today):
             lv = level(c.get(quarter, 0), top)
             delay = i * 0.025 + r * 0.01
             out.append(f'<rect class="c" x="{x}" y="{y}" width="{cell}" height="{cell}" rx="2.5" '
-                       f'fill="{t["levels"][lv]}" style="animation-delay:{delay:.3f}s;'
+                       f'fill="{shade(lang, lv, theme)}" style="animation-delay:{delay:.3f}s;'
                        f'transform-origin:{x + cell / 2}px {y + cell / 2}px"/>')
         out.append(f'<text x="{left + len(quarters) * step + 6}" y="{y + 10}">{sum(c.values()):,}</text>')
 
@@ -137,8 +160,9 @@ def render(rows, theme, today):
     out.append(f'<text x="{left}" y="{base}">Popular languages in my repos.</text>')
     lx = width - right - 5 * step - 30
     out.append(f'<text x="{lx - 30}" y="{base}">Less</text>')
-    for i, color in enumerate(t['levels']):
-        out.append(f'<rect x="{lx + i * step}" y="{base - 10}" width="{cell}" height="{cell}" rx="2.5" fill="{color}"/>')
+    for i in range(5):
+        out.append(f'<rect x="{lx + i * step}" y="{base - 10}" width="{cell}" height="{cell}" rx="2.5" '
+                   f'fill="{shade("Other", i, theme)}"/>')
     out.append(f'<text x="{lx + 5 * step + 4}" y="{base}">More</text>')
     out.append('</svg>')
     return '\n'.join(out) + '\n'
