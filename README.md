@@ -5,7 +5,10 @@ Hello! My name is **Luke Hollenback** 👋. You can see some of what I have work
 
 _The week ending December 19, 2026._
 
-I took [satchel](https://github.com/lukehollenback/satchel), my self-hosted game asset library, from a command-line importer to a full web UI. People can now browse packs and their assets, confirm licenses, set policies for the license terms a project needs, note purchases, and export the catalog for backup, with MCP access for agents up next. I also started [claude-plugins](https://github.com/lukehollenback/claude-plugins), a marketplace of Claude and Claude Code plugins for spec-driven development, coding standards, and writing that is meant to replace my claude-template. Earlier in the week I released [icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp), which gives Claude access to iCloud Calendar, Mail, and Contacts from a container you host yourself, and rebuilt [obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp) around the same OAuth sign-in gate.
+- **[satchel](https://github.com/lukehollenback/satchel)**: I took my self-hosted game asset library from a command-line importer to a full web UI. People can now browse packs and their assets, confirm licenses, set policies for the license terms a project needs, note purchases, and export the catalog for backup. MCP access for agents is up next.
+- **[claude-plugins](https://github.com/lukehollenback/claude-plugins)**: I started a marketplace of Claude and Claude Code plugins for spec-driven development, coding standards, and writing, meant to replace my claude-template.
+- **[icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp)**: I released a container you host yourself that gives Claude access to iCloud Calendar, Mail, and Contacts.
+- **[obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp)**: I rebuilt it around the same OAuth sign-in gate.
 <!-- lately:end -->
 
 <!-- featured:start -->
@@ -13,7 +16,7 @@ I took [satchel](https://github.com/lukehollenback/satchel), my self-hosted game
 
 **[Vocablo](https://getvocablo.com)** teaches real, conversational Mexican Spanish through widgets on your iPhone, iPad, and Mac, so you pick up words just by glancing at your screen. It also has practice games and conversations with an on-device model, with no account needed.
 
-<p align="center"><a href="https://getvocablo.com"><img src="https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="640"></a></p>
+<p align="center"><a href="https://getvocablo.com"><img src="https://image-proxy.lukehollenback.me/r=20,w=600,dpr=2,f=webp/https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="600"></a></p>
 <!-- featured:end -->
 
 <!-- writing:start -->
@@ -115,4 +118,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 11:58<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 21:16<!-- updated:end --> Mountain Time.</sub></p>
