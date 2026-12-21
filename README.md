@@ -3,12 +3,12 @@ Hello! My name is **Luke Hollenback** 👋. You can see some of what I have work
 <!-- lately:start -->
 ## 🛠️ Lately
 
-_The week ending December 19, 2026._
+_The week ending December 21, 2026._
 
+- **[image-proxy](https://github.com/lukehollenback/image-proxy)**: I built an image proxy in Rust that runs on Cloudflare Workers and rounds corners, resizes, and converts images chosen in the URL, so READMEs can show rounded screenshots. It decodes large JPEGs and PNGs at reduced size, keeps each request within a memory budget, and is fuzzed in CI.
 - **[satchel](https://github.com/lukehollenback/satchel)**: I took my self-hosted game asset library from a command-line importer to a full web UI. People can now browse packs and their assets, confirm licenses, set policies for the license terms a project needs, note purchases, and export the catalog for backup. MCP access for agents is up next.
-- **[claude-plugins](https://github.com/lukehollenback/claude-plugins)**: I started a marketplace of Claude and Claude Code plugins for spec-driven development, coding standards, and writing, meant to replace my claude-template.
 - **[icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp)**: I released a container you host yourself that gives Claude access to iCloud Calendar, Mail, and Contacts.
-- **[obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp)**: I rebuilt it around the same OAuth sign-in gate.
+- **[claude-plugins](https://github.com/lukehollenback/claude-plugins)**: I started a marketplace of Claude and Claude Code plugins for spec-driven development, coding standards, and writing, meant to replace my claude-template.
 <!-- lately:end -->
 
 <!-- featured:start -->
@@ -52,7 +52,7 @@ _Software for people to use, along with the sites that support it._
 
 - 🟢 **[vocablo-website](https://github.com/lukehollenback/vocablo-website)**: The site for [Vocablo](https://getvocablo.com), which teaches Mexican Spanish through iPhone, iPad, and Mac widgets. Get it on the [App Store](https://apps.apple.com/app/vocablo-learn-mexican-spanish/id6790215871).
 - 🟢 **[satchel](https://github.com/lukehollenback/satchel)**: A self-hosted game asset library, in early development. People can browse packs, licenses, and project policies in its web UI today, and MCP access for agents comes next.
-- **[wallpaper-generator](https://github.com/lukehollenback/wallpaper-generator)**: Makes desktop and mobile wallpapers from color-theory palettes and layered patterns. [Try it in your browser](https://lukehollenback.me/wallpaper-generator/).
+- 🟢 **[wallpaper-generator](https://github.com/lukehollenback/wallpaper-generator)**: Makes desktop and mobile wallpapers from color-theory palettes and layered patterns. [Try it in your browser](https://lukehollenback.me/wallpaper-generator/).
 
 ### 🎮 Games
 
@@ -72,15 +72,21 @@ _A retro-style MMORPG that is no longer in development._
 
 _Things that run on a schedule or respond to events without someone driving them._
 
-- **[scriptable-shortcuts](https://github.com/lukehollenback/scriptable-shortcuts)**: Scripts for Scriptable and Shortcuts on iOS, starting with an alert for big air-pressure changes.
+- 🟢 **[scriptable-shortcuts](https://github.com/lukehollenback/scriptable-shortcuts)**: Scripts for Scriptable and Shortcuts on iOS, starting with an alert for big air-pressure changes.
 - 🗄️ **[birdcall](https://github.com/lukehollenback/birdcall)**: A Python module and scripts for serverless Twitter bots.
 - 🗄️ **[be-happy-bot](https://github.com/lukehollenback/be-happy-bot)**: A simple, expandable Python IRC bot that loads modules on the fly.
+
+### ☁️ Web Services
+
+_Hosted services that pages and other tools call over HTTP._
+
+- 🟢 **[image-proxy](https://github.com/lukehollenback/image-proxy)**: Rounds corners, resizes, and converts images chosen in the URL, written in Rust for Cloudflare Workers, so READMEs and emails can use transformed images with no build step.
 
 ### 🧰 Tools & Scripts
 
 _Small utilities that do one job when you run them._
 
-- **[aseprite-scripts](https://github.com/lukehollenback/aseprite-scripts)**: Aseprite scripts for tag exports, quick color ramps, and palette remapping.
+- 🟢 **[aseprite-scripts](https://github.com/lukehollenback/aseprite-scripts)**: Aseprite scripts for tag exports, quick color ramps, and palette remapping.
 - 🗄️ **[capulator](https://github.com/lukehollenback/capulator)**: A Go command-line tool that calculates FIFO capital gains on cryptocurrency trades from a CSV ledger.
 
 ### 📡 Systems & Networking
@@ -118,4 +124,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-20 @ 21:16<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-21 @ 00:38<!-- updated:end --> Mountain Time.</sub></p>
