@@ -60,7 +60,7 @@
 <rect class="c" x="740" y="26" width="12" height="12" rx="2.5" fill="#7090c7" style="animation-delay:0.975s;transform-origin:746.0px 32.0px"/>
 <rect class="c" x="755" y="26" width="12" height="12" rx="2.5" fill="#083fa1" style="animation-delay:1.000s;transform-origin:761.0px 32.0px"/>
 <rect class="c" x="770" y="26" width="12" height="12" rx="2.5" fill="#083fa1" style="animation-delay:1.025s;transform-origin:776.0px 32.0px"/>
-<text x="791" y="36">962</text>
+<text x="791" y="36">967</text>
 <circle cx="12" cy="47.0" r="4.5" fill="#3178c6"/>
 <text class="name" x="22" y="51">TypeScript</text>
 <rect class="c" x="152" y="41" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.010s;transform-origin:165.5px 47.0px"/>
@@ -148,7 +148,7 @@
 <rect class="c" x="740" y="56" width="12" height="12" rx="2.5" fill="#e4a2c7" style="animation-delay:0.995s;transform-origin:746.0px 62.0px"/>
 <rect class="c" x="755" y="56" width="12" height="12" rx="2.5" fill="#df7eb3" style="animation-delay:1.020s;transform-origin:761.0px 62.0px"/>
 <rect class="c" x="770" y="56" width="12" height="12" rx="2.5" fill="#db61a2" style="animation-delay:1.045s;transform-origin:776.0px 62.0px"/>
-<text x="791" y="66">363</text>
+<text x="791" y="66">367</text>
 <circle cx="12" cy="77.0" r="4.5" fill="#e34c26"/>
 <text class="name" x="22" y="81">HTML</text>
 <rect class="c" x="152" y="71" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.030s;transform-origin:165.5px 77.0px"/>
@@ -544,7 +544,7 @@
 <rect class="c" x="740" y="191" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.085s;transform-origin:746.0px 197.0px"/>
 <rect class="c" x="755" y="191" width="12" height="12" rx="2.5" fill="#b8bec5" style="animation-delay:1.110s;transform-origin:761.0px 197.0px"/>
 <rect class="c" x="770" y="191" width="12" height="12" rx="2.5" fill="#b8bec5" style="animation-delay:1.135s;transform-origin:776.0px 197.0px"/>
-<text x="791" y="201">39</text>
+<text x="791" y="201">40</text>
 <circle cx="12" cy="212.0" r="4.5" fill="#555555"/>
 <text class="name" x="22" y="216">C</text>
 <rect class="c" x="152" y="206" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.120s;transform-origin:165.5px 212.0px"/>
@@ -985,8 +985,8 @@
 <rect class="c" x="755" y="341" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.210s;transform-origin:761.0px 347.0px"/>
 <rect class="c" x="770" y="341" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.235s;transform-origin:776.0px 347.0px"/>
 <text x="791" y="351">2</text>
-<circle cx="12" cy="362.0" r="4.5" fill="#c6538c"/>
-<text class="name" x="22" y="366">SCSS</text>
+<circle cx="12" cy="362.0" r="4.5" fill="#1d365d"/>
+<text class="name" x="22" y="366">Less</text>
 <rect class="c" x="152" y="356" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.220s;transform-origin:165.5px 362.0px"/>
 <rect class="c" x="185" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.270s;transform-origin:191.0px 362.0px"/>
 <rect class="c" x="200" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.295s;transform-origin:206.0px 362.0px"/>
@@ -997,10 +997,10 @@
 <rect class="c" x="275" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.420s;transform-origin:281.0px 362.0px"/>
 <rect class="c" x="290" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.445s;transform-origin:296.0px 362.0px"/>
 <rect class="c" x="305" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.470s;transform-origin:311.0px 362.0px"/>
-<rect class="c" x="320" y="356" width="12" height="12" rx="2.5" fill="#e3c2d6" style="animation-delay:0.495s;transform-origin:326.0px 362.0px"/>
+<rect class="c" x="320" y="356" width="12" height="12" rx="2.5" fill="#b0bac7" style="animation-delay:0.495s;transform-origin:326.0px 362.0px"/>
 <rect class="c" x="335" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.520s;transform-origin:341.0px 362.0px"/>
 <rect class="c" x="350" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.545s;transform-origin:356.0px 362.0px"/>
-<rect class="c" x="365" y="356" width="12" height="12" rx="2.5" fill="#e3c2d6" style="animation-delay:0.570s;transform-origin:371.0px 362.0px"/>
+<rect class="c" x="365" y="356" width="12" height="12" rx="2.5" fill="#b0bac7" style="animation-delay:0.570s;transform-origin:371.0px 362.0px"/>
 <rect class="c" x="380" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.595s;transform-origin:386.0px 362.0px"/>
 <rect class="c" x="395" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.620s;transform-origin:401.0px 362.0px"/>
 <rect class="c" x="410" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.645s;transform-origin:416.0px 362.0px"/>
@@ -1029,8 +1029,8 @@
 <rect class="c" x="755" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.220s;transform-origin:761.0px 362.0px"/>
 <rect class="c" x="770" y="356" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.245s;transform-origin:776.0px 362.0px"/>
 <text x="791" y="366">2</text>
-<circle cx="12" cy="377.0" r="4.5" fill="#1d365d"/>
-<text class="name" x="22" y="381">Less</text>
+<circle cx="12" cy="377.0" r="4.5" fill="#a86454"/>
+<text class="name" x="22" y="381">Pug</text>
 <rect class="c" x="152" y="371" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.230s;transform-origin:165.5px 377.0px"/>
 <rect class="c" x="185" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.280s;transform-origin:191.0px 377.0px"/>
 <rect class="c" x="200" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.305s;transform-origin:206.0px 377.0px"/>
@@ -1041,10 +1041,10 @@
 <rect class="c" x="275" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.430s;transform-origin:281.0px 377.0px"/>
 <rect class="c" x="290" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.455s;transform-origin:296.0px 377.0px"/>
 <rect class="c" x="305" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.480s;transform-origin:311.0px 377.0px"/>
-<rect class="c" x="320" y="371" width="12" height="12" rx="2.5" fill="#b0bac7" style="animation-delay:0.505s;transform-origin:326.0px 377.0px"/>
+<rect class="c" x="320" y="371" width="12" height="12" rx="2.5" fill="#dac7c5" style="animation-delay:0.505s;transform-origin:326.0px 377.0px"/>
 <rect class="c" x="335" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.530s;transform-origin:341.0px 377.0px"/>
 <rect class="c" x="350" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.555s;transform-origin:356.0px 377.0px"/>
-<rect class="c" x="365" y="371" width="12" height="12" rx="2.5" fill="#b0bac7" style="animation-delay:0.580s;transform-origin:371.0px 377.0px"/>
+<rect class="c" x="365" y="371" width="12" height="12" rx="2.5" fill="#dac7c5" style="animation-delay:0.580s;transform-origin:371.0px 377.0px"/>
 <rect class="c" x="380" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.605s;transform-origin:386.0px 377.0px"/>
 <rect class="c" x="395" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.630s;transform-origin:401.0px 377.0px"/>
 <rect class="c" x="410" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.655s;transform-origin:416.0px 377.0px"/>
@@ -1073,8 +1073,8 @@
 <rect class="c" x="755" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.230s;transform-origin:761.0px 377.0px"/>
 <rect class="c" x="770" y="371" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:1.255s;transform-origin:776.0px 377.0px"/>
 <text x="791" y="381">2</text>
-<circle cx="12" cy="392.0" r="4.5" fill="#a86454"/>
-<text class="name" x="22" y="396">Pug</text>
+<circle cx="12" cy="392.0" r="4.5" fill="#c6538c"/>
+<text class="name" x="22" y="396">SCSS</text>
 <rect class="c" x="152" y="386" width="27" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.240s;transform-origin:165.5px 392.0px"/>
 <rect class="c" x="185" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.290s;transform-origin:191.0px 392.0px"/>
 <rect class="c" x="200" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.315s;transform-origin:206.0px 392.0px"/>
@@ -1085,10 +1085,10 @@
 <rect class="c" x="275" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.440s;transform-origin:281.0px 392.0px"/>
 <rect class="c" x="290" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.465s;transform-origin:296.0px 392.0px"/>
 <rect class="c" x="305" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.490s;transform-origin:311.0px 392.0px"/>
-<rect class="c" x="320" y="386" width="12" height="12" rx="2.5" fill="#dac7c5" style="animation-delay:0.515s;transform-origin:326.0px 392.0px"/>
+<rect class="c" x="320" y="386" width="12" height="12" rx="2.5" fill="#e3c2d6" style="animation-delay:0.515s;transform-origin:326.0px 392.0px"/>
 <rect class="c" x="335" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.540s;transform-origin:341.0px 392.0px"/>
 <rect class="c" x="350" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.565s;transform-origin:356.0px 392.0px"/>
-<rect class="c" x="365" y="386" width="12" height="12" rx="2.5" fill="#dac7c5" style="animation-delay:0.590s;transform-origin:371.0px 392.0px"/>
+<rect class="c" x="365" y="386" width="12" height="12" rx="2.5" fill="#e3c2d6" style="animation-delay:0.590s;transform-origin:371.0px 392.0px"/>
 <rect class="c" x="380" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.615s;transform-origin:386.0px 392.0px"/>
 <rect class="c" x="395" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.640s;transform-origin:401.0px 392.0px"/>
 <rect class="c" x="410" y="386" width="12" height="12" rx="2.5" fill="#eff2f5" style="animation-delay:0.665s;transform-origin:416.0px 392.0px"/>
