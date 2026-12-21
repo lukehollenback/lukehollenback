@@ -53,6 +53,7 @@ STEPS
     - No private repository's name appears anywhere in the file (case-insensitive, whole word). If one matches only as an ordinary word, rephrase that text anyway.
     - Every marker appears exactly once.
     - Neither SVG contains any repository name, private or public (case-insensitive, whole word).
+    - Every `<img>` and `<source>` in README.md either loads from `assets/` or starts with `https://image-proxy.lukehollenback.me/` and includes `r=20`.
     - The git diff touches no file other than README.md and the two SVGs, and nothing in README.md outside the markers.
     If a check fails and you can't fix it, don't push.
 12. Commit with a short plain message saying what changed, or "Refresh the profile timestamp." if nothing else did. Push to `master` without force. If the push is rejected because the branch moved, fetch, redo the edit on the new version, and try once more. Then confirm origin/master holds your commit.
