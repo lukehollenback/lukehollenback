@@ -16,7 +16,7 @@ _The week ending December 21, 2026._
 
 **[Vocablo](https://getvocablo.com)** teaches real, conversational Mexican Spanish through widgets on your iPhone, iPad, and Mac, so you pick up words just by glancing at your screen. It also has practice games and conversations with an on-device model, with no account needed.
 
-<p align="center"><a href="https://getvocablo.com"><img src="https://image-proxy.lukehollenback.me/r=20,w=600,dpr=2,f=webp/https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="600"></a></p>
+<p align="center"><a href="https://getvocablo.com"><img src="https://image-proxy.lukehollenback.me/r=10,w=600,dpr=2,f=webp/https://raw.githubusercontent.com/lukehollenback/vocablo-website/main/assets/og-image.jpg" alt="Three Vocablo screens on iPhone: learned words and progress, a vocabulary widget, and a Spanish conversation with an on-device model." width="600"></a></p>
 <!-- featured:end -->
 
 <!-- writing:start -->
