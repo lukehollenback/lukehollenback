@@ -2,7 +2,7 @@
 
 These are the instructions for the scheduled routine that refreshes this profile page. The routine's own prompt only points here, so changing this file changes what the next run does.
 
-Weekly job for Luke Hollenback: refresh README.md in lukehollenback/lukehollenback (his GitHub profile page), then report to him. Luke wants this published straight to the default branch, `master`, because the profile only shows what is there. Nobody watches the run, so ask nothing while working. Make sensible choices and report them at the end.
+Weekly job for Luke Hollenback: refresh README.md in lukehollenback/lukehollenback (his GitHub profile page), then report to him. Luke wants this published straight to the default branch, `main`, because the profile only shows what is there. Nobody watches the run, so ask nothing while working. Make sensible choices and report them at the end.
 
 SCOPE
 - Change only README.md, assets/languages-light.svg, and assets/languages-dark.svg in lukehollenback/lukehollenback, and in README.md only the text inside these marker pairs: `lately`, `featured`, `writing`, `repo-index` (which contains `private-count`), `languages`, and `updated`. Don't edit scripts/language-heatmap.py; if it fails, report why. Each pair is `<!-- name:start -->` and `<!-- name:end -->`. Never touch the intro or anything else outside them. If Luke has removed a section and its markers, don't bring it back.
@@ -14,7 +14,7 @@ SCOPE
 - Images: every raster image in the README (screenshots, photos, banners) loads through Luke's image proxy, never straight from its source: `https://image-proxy.lukehollenback.me/r=10,w=<display width>,dpr=2,f=webp/<https source URL>`, with the `<img>` tag's `width` set to the same display width. `r=10` gives the 10-pixel corner radius Luke chose, `dpr=2` keeps it sharp on high-density screens, and `f=webp` keeps the rounded corners transparent on both GitHub themes. Pick a display width no larger than half the source image's pixel width, so the proxy never upscales. The heatmap SVGs are the exception: they load directly from `assets/`, because the proxy would flatten their animation and theme colors. The proxy's options are documented at https://image-proxy.lukehollenback.me.
 
 STEPS
-1. Work in a clone of lukehollenback/lukehollenback on `master`. If the working directory isn't one, clone it. Fetch and make sure you are on the latest origin/master. If you can't clone or don't have push access, stop and report why.
+1. Work in a clone of lukehollenback/lukehollenback on `main`. If the working directory isn't one, clone it. Fetch and make sure you are on the latest origin/main. If you can't clone or don't have push access, stop and report why.
 2. List Luke's repositories:
    - First try `gh api "user/repos?affiliation=owner&per_page=100&page=N"`, paging until a page comes back empty.
    - If that is refused, use `gh api -X GET search/repositories -f q='user:lukehollenback fork:true' -f per_page=100`, paging the same way. Check that `incomplete_results` is false and that you collected `total_count` items.
@@ -56,7 +56,7 @@ STEPS
     - Every `<img>` and `<source>` in README.md either loads from `assets/` or starts with `https://image-proxy.lukehollenback.me/` and includes `r=10`.
     - The git diff touches no file other than README.md and the two SVGs, and nothing in README.md outside the markers.
     If a check fails and you can't fix it, don't push.
-12. Commit with a short plain message saying what changed, or "Refresh the profile timestamp." if nothing else did. Push to `master` without force. If the push is rejected because the branch moved, fetch, redo the edit on the new version, and try once more. Then confirm origin/master holds your commit.
+12. Commit with a short plain message saying what changed, or "Refresh the profile timestamp." if nothing else did. Push to `main` without force. If the push is rejected because the branch moved, fetch, redo the edit on the new version, and try once more. Then confirm origin/main holds your commit.
 
 REPORT (your final message, for Luke only, never in the README)
 Be concise and direct, with the headline first.
