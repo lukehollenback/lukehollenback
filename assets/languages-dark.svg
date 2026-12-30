@@ -60,7 +60,7 @@
 <rect class="c" x="740" y="26" width="12" height="12" rx="2.5" fill="#3d547a" style="animation-delay:0.975s;transform-origin:746.0px 32.0px"/>
 <rect class="c" x="755" y="26" width="12" height="12" rx="2.5" fill="#5e82c2" style="animation-delay:1.000s;transform-origin:761.0px 32.0px"/>
 <rect class="c" x="770" y="26" width="12" height="12" rx="2.5" fill="#5e82c2" style="animation-delay:1.025s;transform-origin:776.0px 32.0px"/>
-<text x="791" y="36">728</text>
+<text x="791" y="36">748</text>
 <circle cx="12" cy="47.0" r="4.5" fill="#db61a2"/>
 <text class="name" x="22" y="51">Config &amp; Data</text>
 <rect class="c" x="152" y="41" width="27" height="12" rx="2.5" fill="#503049" style="animation-delay:0.010s;transform-origin:165.5px 47.0px"/>
@@ -104,7 +104,7 @@
 <rect class="c" x="740" y="41" width="12" height="12" rx="2.5" fill="#824269" style="animation-delay:0.985s;transform-origin:746.0px 47.0px"/>
 <rect class="c" x="755" y="41" width="12" height="12" rx="2.5" fill="#b35389" style="animation-delay:1.010s;transform-origin:761.0px 47.0px"/>
 <rect class="c" x="770" y="41" width="12" height="12" rx="2.5" fill="#db61a2" style="animation-delay:1.035s;transform-origin:776.0px 47.0px"/>
-<text x="791" y="51">346</text>
+<text x="791" y="51">355</text>
 <circle cx="12" cy="62.0" r="4.5" fill="#e34c26"/>
 <text class="name" x="22" y="66">HTML</text>
 <rect class="c" x="152" y="56" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.020s;transform-origin:165.5px 62.0px"/>
@@ -192,7 +192,7 @@
 <rect class="c" x="740" y="71" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.005s;transform-origin:746.0px 77.0px"/>
 <rect class="c" x="755" y="71" width="12" height="12" rx="2.5" fill="#2b65a5" style="animation-delay:1.030s;transform-origin:761.0px 77.0px"/>
 <rect class="c" x="770" y="71" width="12" height="12" rx="2.5" fill="#3178c6" style="animation-delay:1.055s;transform-origin:776.0px 77.0px"/>
-<text x="791" y="81">186</text>
+<text x="791" y="81">188</text>
 <circle cx="12" cy="92.0" r="4.5" fill="#F05138"/>
 <text class="name" x="22" y="96">Swift</text>
 <rect class="c" x="152" y="86" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.040s;transform-origin:165.5px 92.0px"/>
@@ -324,7 +324,7 @@
 <rect class="c" x="740" y="116" width="12" height="12" rx="2.5" fill="#1f354a" style="animation-delay:1.035s;transform-origin:746.0px 122.0px"/>
 <rect class="c" x="755" y="116" width="12" height="12" rx="2.5" fill="#274b6a" style="animation-delay:1.060s;transform-origin:761.0px 122.0px"/>
 <rect class="c" x="770" y="116" width="12" height="12" rx="2.5" fill="#2f618b" style="animation-delay:1.085s;transform-origin:776.0px 122.0px"/>
-<text x="791" y="126">98</text>
+<text x="791" y="126">95</text>
 <circle cx="12" cy="137.0" r="4.5" fill="#00ADD8"/>
 <text class="name" x="22" y="141">Go</text>
 <rect class="c" x="152" y="131" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.070s;transform-origin:165.5px 137.0px"/>
@@ -456,7 +456,7 @@
 <rect class="c" x="740" y="161" width="12" height="12" rx="2.5" fill="#55873c" style="animation-delay:1.065s;transform-origin:746.0px 167.0px"/>
 <rect class="c" x="755" y="161" width="12" height="12" rx="2.5" fill="#55873c" style="animation-delay:1.090s;transform-origin:761.0px 167.0px"/>
 <rect class="c" x="770" y="161" width="12" height="12" rx="2.5" fill="#72b948" style="animation-delay:1.115s;transform-origin:776.0px 167.0px"/>
-<text x="791" y="171">69</text>
+<text x="791" y="171">70</text>
 <circle cx="12" cy="182.0" r="4.5" fill="#7c90a2"/>
 <text class="name" x="22" y="186">GDScript</text>
 <rect class="c" x="152" y="176" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.100s;transform-origin:165.5px 182.0px"/>
@@ -543,8 +543,8 @@
 <rect class="c" x="725" y="191" width="12" height="12" rx="2.5" fill="#383f48" style="animation-delay:1.060s;transform-origin:731.0px 197.0px"/>
 <rect class="c" x="740" y="191" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.085s;transform-origin:746.0px 197.0px"/>
 <rect class="c" x="755" y="191" width="12" height="12" rx="2.5" fill="#565e67" style="animation-delay:1.110s;transform-origin:761.0px 197.0px"/>
-<rect class="c" x="770" y="191" width="12" height="12" rx="2.5" fill="#565e67" style="animation-delay:1.135s;transform-origin:776.0px 197.0px"/>
-<text x="791" y="201">39</text>
+<rect class="c" x="770" y="191" width="12" height="12" rx="2.5" fill="#737c85" style="animation-delay:1.135s;transform-origin:776.0px 197.0px"/>
+<text x="791" y="201">41</text>
 <circle cx="12" cy="212.0" r="4.5" fill="#909090"/>
 <text class="name" x="22" y="216">C</text>
 <rect class="c" x="152" y="206" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.120s;transform-origin:165.5px 212.0px"/>
@@ -589,8 +589,8 @@
 <rect class="c" x="755" y="206" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.120s;transform-origin:761.0px 212.0px"/>
 <rect class="c" x="770" y="206" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.145s;transform-origin:776.0px 212.0px"/>
 <text x="791" y="216">20</text>
-<circle cx="12" cy="227.0" r="4.5" fill="#71b417"/>
-<text class="name" x="22" y="231">Game Maker Language</text>
+<circle cx="12" cy="227.0" r="4.5" fill="#7e8b90"/>
+<text class="name" x="22" y="231">Dockerfile</text>
 <rect class="c" x="152" y="221" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.130s;transform-origin:165.5px 227.0px"/>
 <rect class="c" x="185" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.180s;transform-origin:191.0px 227.0px"/>
 <rect class="c" x="200" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.205s;transform-origin:206.0px 227.0px"/>
@@ -605,15 +605,15 @@
 <rect class="c" x="335" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.430s;transform-origin:341.0px 227.0px"/>
 <rect class="c" x="350" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.455s;transform-origin:356.0px 227.0px"/>
 <rect class="c" x="365" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.480s;transform-origin:371.0px 227.0px"/>
-<rect class="c" x="380" y="221" width="12" height="12" rx="2.5" fill="#486f1c" style="animation-delay:0.505s;transform-origin:386.0px 227.0px"/>
-<rect class="c" x="395" y="221" width="12" height="12" rx="2.5" fill="#486f1c" style="animation-delay:0.530s;transform-origin:401.0px 227.0px"/>
+<rect class="c" x="380" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.505s;transform-origin:386.0px 227.0px"/>
+<rect class="c" x="395" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.530s;transform-origin:401.0px 227.0px"/>
 <rect class="c" x="410" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.555s;transform-origin:416.0px 227.0px"/>
 <rect class="c" x="425" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.580s;transform-origin:431.0px 227.0px"/>
 <rect class="c" x="440" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.605s;transform-origin:446.0px 227.0px"/>
 <rect class="c" x="455" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.630s;transform-origin:461.0px 227.0px"/>
 <rect class="c" x="470" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.655s;transform-origin:476.0px 227.0px"/>
 <rect class="c" x="485" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.680s;transform-origin:491.0px 227.0px"/>
-<rect class="c" x="500" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.705s;transform-origin:506.0px 227.0px"/>
+<rect class="c" x="500" y="221" width="12" height="12" rx="2.5" fill="#343d44" style="animation-delay:0.705s;transform-origin:506.0px 227.0px"/>
 <rect class="c" x="515" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.730s;transform-origin:521.0px 227.0px"/>
 <rect class="c" x="530" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.755s;transform-origin:536.0px 227.0px"/>
 <rect class="c" x="545" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.780s;transform-origin:551.0px 227.0px"/>
@@ -631,10 +631,10 @@
 <rect class="c" x="725" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.080s;transform-origin:731.0px 227.0px"/>
 <rect class="c" x="740" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.105s;transform-origin:746.0px 227.0px"/>
 <rect class="c" x="755" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.130s;transform-origin:761.0px 227.0px"/>
-<rect class="c" x="770" y="221" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.155s;transform-origin:776.0px 227.0px"/>
-<text x="791" y="231">15</text>
-<circle cx="12" cy="242.0" r="4.5" fill="#dea584"/>
-<text class="name" x="22" y="246">Rust</text>
+<rect class="c" x="770" y="221" width="12" height="12" rx="2.5" fill="#4f595f" style="animation-delay:1.155s;transform-origin:776.0px 227.0px"/>
+<text x="791" y="231">17</text>
+<circle cx="12" cy="242.0" r="4.5" fill="#71b417"/>
+<text class="name" x="22" y="246">Game Maker Language</text>
 <rect class="c" x="152" y="236" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.140s;transform-origin:165.5px 242.0px"/>
 <rect class="c" x="185" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.190s;transform-origin:191.0px 242.0px"/>
 <rect class="c" x="200" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.215s;transform-origin:206.0px 242.0px"/>
@@ -649,8 +649,8 @@
 <rect class="c" x="335" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.440s;transform-origin:341.0px 242.0px"/>
 <rect class="c" x="350" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.465s;transform-origin:356.0px 242.0px"/>
 <rect class="c" x="365" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.490s;transform-origin:371.0px 242.0px"/>
-<rect class="c" x="380" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.515s;transform-origin:386.0px 242.0px"/>
-<rect class="c" x="395" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.540s;transform-origin:401.0px 242.0px"/>
+<rect class="c" x="380" y="236" width="12" height="12" rx="2.5" fill="#486f1c" style="animation-delay:0.515s;transform-origin:386.0px 242.0px"/>
+<rect class="c" x="395" y="236" width="12" height="12" rx="2.5" fill="#486f1c" style="animation-delay:0.540s;transform-origin:401.0px 242.0px"/>
 <rect class="c" x="410" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.565s;transform-origin:416.0px 242.0px"/>
 <rect class="c" x="425" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.590s;transform-origin:431.0px 242.0px"/>
 <rect class="c" x="440" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.615s;transform-origin:446.0px 242.0px"/>
@@ -675,8 +675,8 @@
 <rect class="c" x="725" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.090s;transform-origin:731.0px 242.0px"/>
 <rect class="c" x="740" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.115s;transform-origin:746.0px 242.0px"/>
 <rect class="c" x="755" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.140s;transform-origin:761.0px 242.0px"/>
-<rect class="c" x="770" y="236" width="12" height="12" rx="2.5" fill="#846758" style="animation-delay:1.165s;transform-origin:776.0px 242.0px"/>
-<text x="791" y="246">14</text>
+<rect class="c" x="770" y="236" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.165s;transform-origin:776.0px 242.0px"/>
+<text x="791" y="246">15</text>
 <circle cx="12" cy="257.0" r="4.5" fill="#ff5a03"/>
 <text class="name" x="22" y="261">Astro</text>
 <rect class="c" x="152" y="251" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.150s;transform-origin:165.5px 257.0px"/>
@@ -720,9 +720,9 @@
 <rect class="c" x="740" y="251" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.125s;transform-origin:746.0px 257.0px"/>
 <rect class="c" x="755" y="251" width="12" height="12" rx="2.5" fill="#963e11" style="animation-delay:1.150s;transform-origin:761.0px 257.0px"/>
 <rect class="c" x="770" y="251" width="12" height="12" rx="2.5" fill="#963e11" style="animation-delay:1.175s;transform-origin:776.0px 257.0px"/>
-<text x="791" y="261">14</text>
-<circle cx="12" cy="272.0" r="4.5" fill="#7e8b90"/>
-<text class="name" x="22" y="276">Dockerfile</text>
+<text x="791" y="261">15</text>
+<circle cx="12" cy="272.0" r="4.5" fill="#dea584"/>
+<text class="name" x="22" y="276">Rust</text>
 <rect class="c" x="152" y="266" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.160s;transform-origin:165.5px 272.0px"/>
 <rect class="c" x="185" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.210s;transform-origin:191.0px 272.0px"/>
 <rect class="c" x="200" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.235s;transform-origin:206.0px 272.0px"/>
@@ -745,7 +745,7 @@
 <rect class="c" x="455" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.660s;transform-origin:461.0px 272.0px"/>
 <rect class="c" x="470" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.685s;transform-origin:476.0px 272.0px"/>
 <rect class="c" x="485" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.710s;transform-origin:491.0px 272.0px"/>
-<rect class="c" x="500" y="266" width="12" height="12" rx="2.5" fill="#343d44" style="animation-delay:0.735s;transform-origin:506.0px 272.0px"/>
+<rect class="c" x="500" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.735s;transform-origin:506.0px 272.0px"/>
 <rect class="c" x="515" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.760s;transform-origin:521.0px 272.0px"/>
 <rect class="c" x="530" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.785s;transform-origin:536.0px 272.0px"/>
 <rect class="c" x="545" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.810s;transform-origin:551.0px 272.0px"/>
@@ -763,8 +763,8 @@
 <rect class="c" x="725" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.110s;transform-origin:731.0px 272.0px"/>
 <rect class="c" x="740" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.135s;transform-origin:746.0px 272.0px"/>
 <rect class="c" x="755" y="266" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.160s;transform-origin:761.0px 272.0px"/>
-<rect class="c" x="770" y="266" width="12" height="12" rx="2.5" fill="#4f595f" style="animation-delay:1.185s;transform-origin:776.0px 272.0px"/>
-<text x="791" y="276">13</text>
+<rect class="c" x="770" y="266" width="12" height="12" rx="2.5" fill="#846758" style="animation-delay:1.185s;transform-origin:776.0px 272.0px"/>
+<text x="791" y="276">14</text>
 <circle cx="12" cy="287.0" r="4.5" fill="#5959ac"/>
 <text class="name" x="22" y="291">Lua</text>
 <rect class="c" x="152" y="281" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.170s;transform-origin:165.5px 287.0px"/>
@@ -985,8 +985,8 @@
 <rect class="c" x="755" y="341" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.210s;transform-origin:761.0px 347.0px"/>
 <rect class="c" x="770" y="341" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.235s;transform-origin:776.0px 347.0px"/>
 <text x="791" y="351">2</text>
-<circle cx="12" cy="362.0" r="4.5" fill="#6c7c96"/>
-<text class="name" x="22" y="366">Less</text>
+<circle cx="12" cy="362.0" r="4.5" fill="#a86454"/>
+<text class="name" x="22" y="366">Pug</text>
 <rect class="c" x="152" y="356" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.220s;transform-origin:165.5px 362.0px"/>
 <rect class="c" x="185" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.270s;transform-origin:191.0px 362.0px"/>
 <rect class="c" x="200" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.295s;transform-origin:206.0px 362.0px"/>
@@ -997,10 +997,10 @@
 <rect class="c" x="275" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.420s;transform-origin:281.0px 362.0px"/>
 <rect class="c" x="290" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.445s;transform-origin:296.0px 362.0px"/>
 <rect class="c" x="305" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.470s;transform-origin:311.0px 362.0px"/>
-<rect class="c" x="320" y="356" width="12" height="12" rx="2.5" fill="#2f3846" style="animation-delay:0.495s;transform-origin:326.0px 362.0px"/>
+<rect class="c" x="320" y="356" width="12" height="12" rx="2.5" fill="#413132" style="animation-delay:0.495s;transform-origin:326.0px 362.0px"/>
 <rect class="c" x="335" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.520s;transform-origin:341.0px 362.0px"/>
 <rect class="c" x="350" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.545s;transform-origin:356.0px 362.0px"/>
-<rect class="c" x="365" y="356" width="12" height="12" rx="2.5" fill="#2f3846" style="animation-delay:0.570s;transform-origin:371.0px 362.0px"/>
+<rect class="c" x="365" y="356" width="12" height="12" rx="2.5" fill="#413132" style="animation-delay:0.570s;transform-origin:371.0px 362.0px"/>
 <rect class="c" x="380" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.595s;transform-origin:386.0px 362.0px"/>
 <rect class="c" x="395" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.620s;transform-origin:401.0px 362.0px"/>
 <rect class="c" x="410" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.645s;transform-origin:416.0px 362.0px"/>
@@ -1029,8 +1029,8 @@
 <rect class="c" x="755" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.220s;transform-origin:761.0px 362.0px"/>
 <rect class="c" x="770" y="356" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.245s;transform-origin:776.0px 362.0px"/>
 <text x="791" y="366">2</text>
-<circle cx="12" cy="377.0" r="4.5" fill="#a86454"/>
-<text class="name" x="22" y="381">Pug</text>
+<circle cx="12" cy="377.0" r="4.5" fill="#c6538c"/>
+<text class="name" x="22" y="381">SCSS</text>
 <rect class="c" x="152" y="371" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.230s;transform-origin:165.5px 377.0px"/>
 <rect class="c" x="185" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.280s;transform-origin:191.0px 377.0px"/>
 <rect class="c" x="200" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.305s;transform-origin:206.0px 377.0px"/>
@@ -1041,10 +1041,10 @@
 <rect class="c" x="275" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.430s;transform-origin:281.0px 377.0px"/>
 <rect class="c" x="290" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.455s;transform-origin:296.0px 377.0px"/>
 <rect class="c" x="305" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.480s;transform-origin:311.0px 377.0px"/>
-<rect class="c" x="320" y="371" width="12" height="12" rx="2.5" fill="#413132" style="animation-delay:0.505s;transform-origin:326.0px 377.0px"/>
+<rect class="c" x="320" y="371" width="12" height="12" rx="2.5" fill="#4a2c42" style="animation-delay:0.505s;transform-origin:326.0px 377.0px"/>
 <rect class="c" x="335" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.530s;transform-origin:341.0px 377.0px"/>
 <rect class="c" x="350" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.555s;transform-origin:356.0px 377.0px"/>
-<rect class="c" x="365" y="371" width="12" height="12" rx="2.5" fill="#413132" style="animation-delay:0.580s;transform-origin:371.0px 377.0px"/>
+<rect class="c" x="365" y="371" width="12" height="12" rx="2.5" fill="#4a2c42" style="animation-delay:0.580s;transform-origin:371.0px 377.0px"/>
 <rect class="c" x="380" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.605s;transform-origin:386.0px 377.0px"/>
 <rect class="c" x="395" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.630s;transform-origin:401.0px 377.0px"/>
 <rect class="c" x="410" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.655s;transform-origin:416.0px 377.0px"/>
@@ -1073,8 +1073,8 @@
 <rect class="c" x="755" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.230s;transform-origin:761.0px 377.0px"/>
 <rect class="c" x="770" y="371" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:1.255s;transform-origin:776.0px 377.0px"/>
 <text x="791" y="381">2</text>
-<circle cx="12" cy="392.0" r="4.5" fill="#c6538c"/>
-<text class="name" x="22" y="396">SCSS</text>
+<circle cx="12" cy="392.0" r="4.5" fill="#6c7c96"/>
+<text class="name" x="22" y="396">Less</text>
 <rect class="c" x="152" y="386" width="27" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.240s;transform-origin:165.5px 392.0px"/>
 <rect class="c" x="185" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.290s;transform-origin:191.0px 392.0px"/>
 <rect class="c" x="200" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.315s;transform-origin:206.0px 392.0px"/>
@@ -1085,10 +1085,10 @@
 <rect class="c" x="275" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.440s;transform-origin:281.0px 392.0px"/>
 <rect class="c" x="290" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.465s;transform-origin:296.0px 392.0px"/>
 <rect class="c" x="305" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.490s;transform-origin:311.0px 392.0px"/>
-<rect class="c" x="320" y="386" width="12" height="12" rx="2.5" fill="#4a2c42" style="animation-delay:0.515s;transform-origin:326.0px 392.0px"/>
+<rect class="c" x="320" y="386" width="12" height="12" rx="2.5" fill="#2f3846" style="animation-delay:0.515s;transform-origin:326.0px 392.0px"/>
 <rect class="c" x="335" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.540s;transform-origin:341.0px 392.0px"/>
 <rect class="c" x="350" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.565s;transform-origin:356.0px 392.0px"/>
-<rect class="c" x="365" y="386" width="12" height="12" rx="2.5" fill="#4a2c42" style="animation-delay:0.590s;transform-origin:371.0px 392.0px"/>
+<rect class="c" x="365" y="386" width="12" height="12" rx="2.5" fill="#2f3846" style="animation-delay:0.590s;transform-origin:371.0px 392.0px"/>
 <rect class="c" x="380" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.615s;transform-origin:386.0px 392.0px"/>
 <rect class="c" x="395" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.640s;transform-origin:401.0px 392.0px"/>
 <rect class="c" x="410" y="386" width="12" height="12" rx="2.5" fill="#151b23" style="animation-delay:0.665s;transform-origin:416.0px 392.0px"/>

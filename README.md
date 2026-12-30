@@ -3,11 +3,12 @@ Hello! My name is **Luke Hollenback** 👋. You can see some of what I have work
 <!-- lately:start -->
 ## 🛠️ Lately
 
-_The week ending December 21, 2026._
+_The week ending December 29, 2026._
 
-- **[image-proxy](https://github.com/lukehollenback/image-proxy)**: I built an image proxy in Rust that runs on Cloudflare Workers and rounds corners, resizes, and converts images chosen in the URL, so READMEs can show rounded screenshots. It decodes large JPEGs and PNGs at reduced size, keeps each request within a memory budget, and is fuzzed in CI.
-- **[icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp)**: I released a container you host yourself that gives Claude access to iCloud Calendar, Mail, and Contacts.
-- **[claude-plugins](https://github.com/lukehollenback/claude-plugins)**: I started a marketplace of Claude and Claude Code plugins for spec-driven development, coding standards, and writing, meant to replace my claude-template.
+- **[web-remote-mcp](https://github.com/lukehollenback/web-remote-mcp)**: I released a container you host yourself that gives Claude and other MCP clients a web search and a page fetcher, behind an OAuth sign-in and a Cloudflare Tunnel.
+- **[icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp)**: Every merge now publishes a tested image, so a server can update itself on a schedule, and the container shuts down cleanly when Docker stops it.
+- **[obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp)**: It got the same automatic publishing and clean shutdown, and the image moved to Node 26.
+- **[lukehollenback.github.io](https://github.com/lukehollenback/lukehollenback.github.io)**: I trimmed the projects page of [lukehollenback.me](https://lukehollenback.me) to a selection, and added thumbnails to the list and links at the top of each project.
 <!-- lately:end -->
 
 <!-- featured:start -->
@@ -35,6 +36,7 @@ _Servers and services that give AI agents new data, tools, or context._
 
 - 🟢 **[icloud-remote-mcp](https://github.com/lukehollenback/icloud-remote-mcp)**: Gives Claude and other MCP clients access to iCloud Calendar, Mail, and Contacts from a container on your own server.
 - 🟢 **[obsidian-headless-mcp](https://github.com/lukehollenback/obsidian-headless-mcp)**: Gives Claude and other MCP clients access to an Obsidian vault from your own server, with no desktop app running.
+- 🟢 **[web-remote-mcp](https://github.com/lukehollenback/web-remote-mcp)**: Gives Claude and other MCP clients a web search and a page fetcher that run in a container on your own server.
 
 ### 🤖 AI-Assisted Development
 
@@ -122,4 +124,4 @@ _Personal and standalone websites. Sites for a specific app belong with that app
 
 ---
 
-<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-28 @ 18:16<!-- updated:end --> Mountain Time.</sub></p>
+<p align="center"><sub>🤖 This page was updated by my agents on <!-- updated:start -->2026-12-29 @ 18:32<!-- updated:end --> Mountain Time.</sub></p>
